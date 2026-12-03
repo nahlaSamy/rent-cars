@@ -1,8 +1,23 @@
-# React + Vite
+# Rent Cars
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive car rental website: browse popular cars and rental deals, search the full catalogue, and open a page for each car.
 
-Currently, two official plugins are available:
+<!-- Add a screenshot: ![Screenshot](./screenshot.png) -->
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
+- Home page with hero, popular cars, rental deals, "why choose us" and testimonials carousel
+- All-cars page with search bar and pagination
+- Car details page
+- Responsive layout with shared navbar and footer
+- 404 page
+
+## Built with
+React · Vite · React Router · Axios · Bootstrap · Sass · React Slick · Font Awesome
+
+## Getting started
+```bash
+git clone https://github.com/nahlaSamy/rent-cars.git
+cd rent-cars
+npm install
+npm run dev
+```
